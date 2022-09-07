@@ -1,11 +1,11 @@
 # Inicio del Proyecto Final de Algoritmos:
 ###  Miembros:
-<p>
-Juan José Zuluaga
+
+<p>Juan José Zuluaga </p>
 Juan Felipe Bravo
 Sebastián Buitrago
 Juan David Serna
-</p>
+
 
 # Fase 1: Planeación 
 Proyecto inicial: Sudoku
