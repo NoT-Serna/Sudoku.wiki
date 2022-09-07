@@ -2,15 +2,15 @@
 ###  Miembros:
 
 <p>Juan José Zuluaga </p>
-Juan Felipe Bravo
-Sebastián Buitrago
-Juan David Serna
+<p>Juan Felipe Bravo </p>
+<p>Sebastián Buitrago </p>
+<p> Juan David Serna </p>
 
 
 # Fase 1: Planeación 
-Proyecto inicial: Sudoku
-Roles: 
-Gerencia Serna
-Diseño: Bravo
-Pruebas : Zuluaga
-Documentación: Buitrago
+<p> Proyecto inicial: Sudoku </p>
+<p> Roles: </p>
+<p> Gerencia Serna </p>
+<p> Diseño: Bravo </p>
+<p> Pruebas : Zuluaga </p>
+<p> Documentación: Buitrago </p>
